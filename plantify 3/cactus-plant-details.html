@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل نبات الصبار (Cactus)</title>
+    <!-- تم إبقاء خط Cairo لتحسين مظهر الخطوط العربية -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="details.css">  
+    <link rel="icon" href="images/icon3.ico" type="image/x-icon">
+
+</head>
+<body>
+
+    <!-- الكلاس الرئيسي للتفاصيل -->
+    <section class="details">
+        
+        <!-- قسم الصورة ومعرض الصور المصغرة -->
+        <div class="image-section">
+            <!-- مدخلات مخفية للتحكم في معرض الصور -->
+            <input type="radio" name="gallery" id="img1" checked>
+            <input type="radio" name="gallery" id="img2">
+            <input type="radio" name="gallery" id="img3">
+
+            <!-- الصورة الرئيسية (تتغير بالـ CSS) -->
+            <div class="main-photo">
+                <div class="photo photo1" style="background-image: url(images/cactus2.png);"></div>
+                <div class="photo photo2" style="background-image: url(images/tallCatus3.png);"></div>
+                <div class="photo photo3" style="background-image: url(images/tallCactus2.png);"></div>
+            </div>
+
+            <!-- الصور المصغرة -->
+            <div class="thumbnails">
+                <label for="img1"><img src="images/cactus2.png" alt="صورة صبار صحراوي"></label>
+                <label for="img2"><img src="images/tallCatus3.png" alt="صورة زهرة الصبار"></label>
+                <label for="img3"><img src="images/tallCactus2.png" alt="صورة نبات عصاري"></label>
+            </div>
+        </div>
+
+        <!-- قسم معلومات النبات -->
+        <div class="info">
+            <h1>الصبار (Cactus)</h1>
+            <p class="category">نبات صحراوي / عصاري / مقاوم للجفاف</p>
+
+            <!-- تبويبات باستخدام radio -->
+            <div class="tabs">
+                <input type="radio" name="tab" id="tab1" checked>
+                <label for="tab1">الوصف</label>
+
+                <input type="radio" name="tab" id="tab2">
+                <label for="tab2">نصائح العناية</label>
+
+                <input type="radio" name="tab" id="tab3">
+                <label for="tab3">الفوائد</label>
+
+                <input type="radio" name="tab" id="tab4">
+                <label for="tab4">معلومات عامة</label>
+
+                <div class="tab-content">
+                    <div class="tab-pane" id="content1">
+                        <p>الصبار هو نوع من النباتات العصارية التي تنمو في المناطق الجافة وتتميز بقدرتها الفائقة على تخزين الماء في سيقانها وجذورها. يتميز بأشكاله المتنوعة، وله أشواك بدلاً من الأوراق لحماية مخزونه المائي من الحيوانات، ويزهر بألوان زاهية في بعض الأنواع.</p>
+                    </div>
+
+                    <div class="tab-pane" id="content2">
+                        <ul>
+                            <!-- معلومات العناية بالصبار -->
+                            <li><strong>الإضاءة:</strong> يحتاج إلى إضاءة ساطعة جداً، ويفضل الكثير من الشمس المباشرة.</li>
+                            <li><strong>الري:</strong> قلل الري إلى أقصى حد. يُروى الصبار فقط عندما تجف التربة تماماً، عادةً كل 3-6 أسابيع حسب الموسم.</li>
+                            <li><strong>التربة:</strong> يجب استخدام تربة خاصة بالصبار أو العصاريات ذات تصريف ممتاز لتجنب تعفن الجذور.</li>
+                            <li><strong>السماد:</strong> يتم تسميده مرة واحدة في الربيع أو الصيف بسماد مخفف مخصص للصبار.</li>
+                            <li><strong>التدوير:</strong> قم بتدوير الأصيص بشكل دوري لضمان تعرض جميع الجوانب للشمس.</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-pane" id="content3">
+                        <ul>
+                            <!-- فوائد الصبار -->
+                            <li><strong>سهولة العناية:</strong> من أسهل النباتات للمبتدئين لشدة تحمله وقلة احتياجه للماء.</li>
+                            <li><strong>ديكور صحراوي:</strong> يضفي لمسة عصرية وجمالية فريدة تناسب الديكورات المختلفة.</li>
+                            <li><strong>تحمل الجفاف:</strong> مثالي للأشخاص الذين يسافرون كثيراً أو ينسون الري.</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-pane" id="content4">
+                        <p>
+                            <strong>الموطن الأصلي:</strong> الأمريكتان (من كندا إلى باتاغونيا).<br>
+                            <strong>ملحوظة:</strong> لا تمتلك كل العصاريات أشواكًا، ولكن كل نباتات الصبار تعتبر من العصاريات.<br>
+                            <strong>التكيف:</strong> يتكيف الصبار مع البيئات القاسية عن طريق تخزين الماء والقيام بعملية التمثيل الضوئي ليلاً (CAM).
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- زر العودة -->
+            <a href="index.html#cactus-plant" class="back">← العودة إلى المعرض</a>
+        </div>
+    </section>
+
+</body>
+</html>

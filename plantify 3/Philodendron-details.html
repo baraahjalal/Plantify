@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- إعدادات الصفحة الأساسية -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- عنوان الصفحة -->
+    <title>تفاصيل نبات فيلوديندرون (Philodendron)</title>
+
+    <!-- خط Cairo -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;800&display=swap" rel="stylesheet">
+
+    <!-- ملف التنسيق الخاص بصفحات التفاصيل -->
+    <link rel="stylesheet" href="details.css">
+    <link rel="icon" href="images/icon3.ico" type="image/x-icon">
+
+</head>
+<body>
+
+<!-- قسم تفاصيل النبات -->
+<section class="details">
+
+    <!-- ================== قسم الصور ================== -->
+    <div class="image-section">
+
+        <!-- أزرار التحكم بالصور (Radio Buttons) -->
+        <input type="radio" name="gallery" id="img1" checked>
+        <input type="radio" name="gallery" id="img2">
+        <input type="radio" name="gallery" id="img3">
+
+        <!-- الصورة الرئيسية -->
+        <div class="main-photo">
+            <div class="photo photo1" style="background-image: url(images/Philodendron.jpg);"></div>
+            <div class="photo photo2" style="background-image: url(images/Philodendron2.jpg);"></div>
+            <div class="photo photo3" style="background-image: url(images/Philodendron3.jpg);"></div>
+        </div>
+
+        <!-- الصور المصغرة -->
+        <div class="thumbnails">
+            <label for="img1">
+                <img src="images/Philodendron.jpg" alt="فيلوديندرون 1">
+            </label>
+            <label for="img2">
+                <img src="images/Philodendron2.jpg" alt="فيلوديندرون 2">
+            </label>
+            <label for="img3">
+                <img src="images/Philodendron3.jpg" alt="فيلوديندرون 3">
+            </label>
+        </div>
+    </div>
+
+    <!-- ================== قسم المعلومات ================== -->
+    <div class="info">
+
+        <!-- اسم النبات -->
+        <h1>فيلوديندرون (Philodendron)</h1>
+
+        <!-- تصنيف النبات -->
+        <p class="category">نبات استوائي / متسلق ومتدلي / ورقي</p>
+
+        <!-- ================== التبويبات ================== -->
+        <div class="tabs">
+
+            <!-- أزرار التبويبات -->
+            <input type="radio" name="tab" id="tab1" checked>
+            <label for="tab1">الوصف</label>
+
+            <input type="radio" name="tab" id="tab2">
+            <label for="tab2">نصائح العناية</label>
+
+            <input type="radio" name="tab" id="tab3">
+            <label for="tab3">الفوائد</label>
+
+            <input type="radio" name="tab" id="tab4">
+            <label for="tab4">معلومات عامة</label>
+
+            <!-- محتوى التبويبات -->
+            <div class="tab-content">
+
+                <!-- وصف النبات -->
+                <div class="tab-pane" id="content1">
+                    <p>
+                        الفيلوديندرون هو جنس واسع من النباتات الاستوائية، يشمل أنواعًا
+                        متسلقة ومتدلية وأخرى قائمة بأوراق كبيرة أو قلبية.
+                        يتميز بتحمله العالي وقدرته على التأقلم داخل المنازل.
+                    </p>
+                </div>
+
+                <!-- نصائح العناية -->
+                <div class="tab-pane" id="content2">
+                    <ul>
+                        <li><strong>الإضاءة:</strong> متوسطة إلى ساطعة غير مباشرة.</li>
+                        <li><strong>الري:</strong> عند جفاف 2–3 سم من سطح التربة.</li>
+                        <li><strong>الرطوبة:</strong> يفضل الرطوبة العادية إلى العالية.</li>
+                        <li><strong>التسميد:</strong> مرة شهريًا خلال موسم النمو.</li>
+                    </ul>
+                </div>
+
+                <!-- فوائد النبات -->
+                <div class="tab-pane" id="content3">
+                    <ul>
+                        <li><strong>تنقية الهواء:</strong> يساهم في إزالة الفورمالديهايد.</li>
+                        <li><strong>سهل العناية:</strong> مناسب للمبتدئين.</li>
+                        <li><strong>تنوع جمالي:</strong> أشكال وألوان متعددة للأوراق.</li>
+                    </ul>
+                </div>
+
+                <!-- معلومات عامة -->
+                <div class="tab-pane" id="content4">
+                    <p>
+                        <strong>الموطن الأصلي:</strong> الغابات الاستوائية في أمريكا الوسطى والجنوبية.<br>
+                        <strong>معنى الاسم:</strong> "محب الأشجار" باليونانية.<br>
+                        <strong>تنبيه:</strong> النبات سام عند تناوله من قبل الإنسان أو الحيوانات الأليفة.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- زر العودة للصفحة الرئيسية -->
+        <a href="index.html#Philodendron" class="back">
+            ← العودة إلى المعرض
+        </a>
+
+    </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل نبات البوثوس (Pothos)</title>
+    <!-- تم إبقاء خط Cairo لتحسين مظهر الخطوط العربية -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="details.css">
+    <link rel="icon" href="images/icon3.ico" type="image/x-icon">
+
+</head>
+<body>
+
+    <!-- الكلاس الرئيسي للتفاصيل -->
+    <section class="details">
+        
+        <!-- قسم الصورة ومعرض الصور المصغرة -->
+        <div class="image-section">
+            <!-- مدخلات مخفية للتحكم في معرض الصور -->
+            <input type="radio" name="gallery" id="img1" checked>
+            <input type="radio" name="gallery" id="img2">
+            <input type="radio" name="gallery" id="img3">
+
+            <!-- الصورة الرئيسية (تتغير بالـ CSS) -->
+            <div class="main-photo">
+                <div class="photo photo1" style="background-image: url(images/Pothos.jpg);"></div>
+                <div class="photo photo2" style="background-image: url(images/Pothos3.jpg);"></div>
+                <div class="photo photo3" style="background-image: url(images/Pothos4.jpg);"></div>
+            </div>
+
+            <!-- الصور المصغرة -->
+            <div class="thumbnails">
+                <label for="img1"><img src="images/Pothos.jpg" alt="بوثوس 1"></label>
+                <label for="img2"><img src="images/Pothos3.jpg" alt="بوثوس 2"></label>
+                <label for="img3"><img src="images/Pothos4.jpg" alt="بوثوس 3"></label>
+            </div>
+        </div>
+
+        <!-- قسم معلومات النبات -->
+        <div class="info">
+            <h1>البوثوس (Pothos)</h1>
+            <p class="category">نبات متسلق / متدلي / سهل العناية للمبتدئين</p>
+
+            <!-- تبويبات باستخدام radio -->
+            <div class="tabs">
+                <input type="radio" name="tab" id="tab1" checked>
+                <label for="tab1">الوصف</label>
+
+                <input type="radio" name="tab" id="tab2">
+                <label for="tab2">نصائح العناية</label>
+
+                <input type="radio" name="tab" id="tab3">
+                <label for="tab3">الفوائد</label>
+
+                <input type="radio" name="tab" id="tab4">
+                <label for="tab4">معلومات عامة</label>
+
+                <div class="tab-content">
+    <div class="tab-pane" id="content1">
+        <p>
+            <strong>التعريف:</strong>
+            البوثوس (Epipremnum aureum) هو نبات متدلي مشهور بأوراقه القلبية الشكل والمتنوعة الألوان (عادةً أخضر مع خطوط صفراء أو بيضاء). يُعرف بكونه "نبات المبتدئين" لقدرته الفائقة على تحمل الظروف المختلفة.
+        </p>
+    </div>
+
+    <div class="tab-pane" id="content2">
+        <ul>
+            <!-- معلومات العناية بالبوثوس -->
+            <li><strong>الإضاءة:</strong> إضاءة متوسطة غير مباشرة هي الأفضل. يمكنه تحمل الإضاءة المنخفضة، لكن الأوراق تفقد تلونها.</li>
+            <li><strong>الري:</strong> يتم الري عندما تجف التربة تمامًا. يتسامح مع الجفاف القصير، لكن الإفراط في الري قاتل.</li>
+            <li><strong>التكاثر:</strong> سهل جداً عن طريق وضع قصاصات من الساق في الماء أو التربة.</li>
+            <li><strong>التقليم:</strong> يمكن قصه بانتظام لتشجيع النمو الكثيف.</li>
+        </ul>
+    </div>
+
+    <div class="tab-pane" id="content3">
+        <ul>
+            <!-- فوائد البوثوس -->
+            <li><strong>تنقية الهواء:</strong> من أنجح النباتات في امتصاص السموم الداخلية مثل الفورمالديهايد وأول أكسيد الكربون.</li>
+            <li><strong>مرونة النمو:</strong> يمكن زراعته في الأصيص، أو جعله يتسلق، أو حتى في المزهريات المائية.</li>
+            <li><strong>سهولة العناية:</strong> يتحمل الإهمال والتفاوت في ظروف الإضاءة والري.</li>
+        </ul>
+    </div>
+
+    <div class="tab-pane" id="content4">
+        <p>
+            <strong>الموطن الأصلي:</strong> جنوب شرق آسيا وجزر المحيط الهادئ.<br>
+            <strong>الاسم الشائع الآخر:</strong> اللبلاب الشيطاني (Devil's Ivy)، لأنه من الصعب قتله ويبقى أخضر حتى في الظلام.<br>
+            <strong>ملحوظة:</strong> النبات سام عند تناوله ويجب إبعاده عن متناول الأطفال والحيوانات الأليفة.
+        </p>
+    </div>
+</div>
+
+            </div>
+
+            <!-- زر العودة -->
+            <a href="index.html#Pothos" class="back">← العودة إلى المعرض</a>
+        </div>
+    </section>
+
+</body>
+</html>

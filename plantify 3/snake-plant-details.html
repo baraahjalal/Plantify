@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تفاصيل نبات جلد النمر</title>
+  <link rel="stylesheet" href="details.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/icon3.ico" type="image/x-icon">
+
+</head>
+
+<body>
+
+
+<section class="details">
+  <!-- صورة رئيسية + صور مصغرة -->
+  <div class="image-section">
+    <!-- مدخلات مخفية للتحكم -->
+    <input type="radio" name="gallery" id="img1" checked>
+    <input type="radio" name="gallery" id="img2">
+    <input type="radio" name="gallery" id="img3">
+
+    <!-- الصورة الرئيسية (تتغير بالـ CSS) -->
+    <div class="main-photo">
+      <div class="photo photo1"></div>
+      <div class="photo photo2"></div>
+      <div class="photo photo3"></div>
+    </div>
+
+    <!-- الصور المصغرة -->
+    <div class="thumbnails">
+      <label for="img1"><img src="images/snake plant.jpg" alt="صورة 1"></label>
+      <label for="img2"><img src="images/snake1.png" alt="صورة 2"></label>
+      <label for="img3"><img src="images/snake2.png" alt="صورة 3"></label>
+    </div>
+  </div>
+
+  <!-- معلومات النبات -->
+  <div class="info">
+    <h1>جلد النمر (Snake Plant)</h1>
+    <p class="category">نبات منزلي / منقي للهواء</p>
+
+    <!-- تبويبات باستخدام radio -->
+    <div class="tabs">
+      <input type="radio" name="tab" id="tab1" checked>
+      <label for="tab1">الوصف</label>
+
+      <input type="radio" name="tab" id="tab2">
+      <label for="tab2">نصائح العناية</label>
+
+      <input type="radio" name="tab" id="tab3">
+      <label for="tab3">الفوائد</label>
+
+      <input type="radio" name="tab" id="tab4">
+      <label for="tab4">معلومات عامة</label>
+
+      <div class="tab-content">
+        <div class="tab-pane" id="content1">
+          <p>
+                نبات منزلي شديد التحمل يتميز بأوراقه الطويلة والعمودية التي تشبه السيف.
+                أوراقه خضراء داكنة مع خطوط أفقية أو حواف صفراء، مما يمنحه مظهره المميز.
+            </p>
+        </div>
+        <div class="tab-pane" id="content2">
+          <ul>
+ <li><strong>الإضاءة:</strong> يفضل الضوء الساطع غير المباشر، ولكنه يتكيف مع الإضاءة المنخفضة.</li>
+ <li><strong>الري:</strong> تجنب الإفراط في الري نهائياً. اترك التربة تجف تماماً بين فترات السقي لتفادي تعفن الجذور.</li>
+ <li><strong>التربة:</strong> يحتاج إلى تربة جيدة التصريف (مثل خليط الصبار أو العصاريات).</li>
+</ul>
+        </div>
+        <div class="tab-pane" id="content3">
+          <ul>
+           <li>منقي ممتاز للهواء (يمتص السموم الضارة مثل الفورمالديهايد والبنزين).</li>
+               <li>يطلق الأكسجين ليلاً، مما يجعله نباتاً مثالياً لغرف النوم.</li>
+               <li>نبات شديد التحمل، يتكيف مع الإهمال ومناسب للمبتدئين.</li>
+          </ul>
+        </div>
+        <div class="tab-pane" id="content4">
+        <p>
+                <strong>الموطن الأصلي:</strong> غرب أفريقيا الاستوائية.<br>
+                <strong>الأسماء الشائعة:</strong> يعرف أيضاً باسم "لسان الحماة" (<span dir="ltr">Mother-in-law's Tongue</span>).<br>
+                <strong>السمية:</strong> يعتبر ساماً بشكل خفيف للحيوانات الأليفة والبشر إذا تم تناوله.
+            </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- زر العودة -->
+    <a href="index.html#snake-plant" class="back">← العودة إلى المعرض</a>
+  </div>
+</section>
+ 
+
+</body>
+</html>

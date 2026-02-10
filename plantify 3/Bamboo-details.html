@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل نبات عصا موسى (Bamboo)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="details.css">
+    <link rel="icon" href="images/icon3.ico" type="image/x-icon">
+
+</head>
+<body>
+
+    <!-- الكلاس الرئيسي للتفاصيل -->
+    <section class="details">
+        
+        <!-- قسم الصورة ومعرض الصور المصغرة -->
+        <div class="image-section">
+            <!-- مدخلات مخفية للتحكم في معرض الصور -->
+            <input type="radio" name="gallery" id="img1" checked>
+            <input type="radio" name="gallery" id="img2">
+            <input type="radio" name="gallery" id="img3">
+
+            <!-- الصورة الرئيسية (تتغير بالـ CSS) -->
+            <div class="main-photo">
+                <div class="photo photo1" style="background-image: url(images/Bamboo2.jpg);"></div>
+                <div class="photo photo2" style="background-image: url(images/Bamboo5.jpg);"></div>
+                <div class="photo photo3" style="background-image: url(images/Bamboo3.jpg);"></div>
+            </div>
+
+            <!-- الصور المصغرة -->
+            <div class="thumbnails">
+                <label for="img1"><img src="images/Bamboo2.jpg" alt="عصا موسى 1"></label>
+                <label for="img2"><img src="images/Bamboo5.jpg" alt="عصا موسى 2"></label>
+                <label for="img3"><img src="images/Bamboo3.jpg" alt="عصا موسى 3"></label>
+            </div>
+        </div>
+
+        <!-- قسم معلومات النبات -->
+        <div class="info">
+            <h1>عصا موسى (Lucky Bamboo)</h1>
+            <p class="category">نبات ورقي / ينمو في الماء أو التربة / رمز الحظ السعيد</p>
+
+            <!-- تبويبات باستخدام radio -->
+            <div class="tabs">
+                <input type="radio" name="tab" id="tab1" checked>
+                <label for="tab1">الوصف</label>
+
+                <input type="radio" name="tab" id="tab2">
+                <label for="tab2">نصائح العناية</label>
+
+                <input type="radio" name="tab" id="tab3">
+                <label for="tab3">الفوائد</label>
+
+                <input type="radio" name="tab" id="tab4">
+                <label for="tab4">معلومات عامة</label>
+
+                <div class="tab-content">
+                    <div class="tab-pane" id="content1">
+                        <p>عصا موسى (Lucky Bamboo) هو الاسم الشائع لنبات دراسينا ساندريانا (<span dir="ltr">Dracaena sanderiana</span>). على الرغم من اسمه، فهو ليس بامبو حقيقي ولكنه ينتمي لعائلة الدراسينا. يزرع عادة في الماء أو التربة، ويتميز بسوقه الخضراء المستقيمة أو الملتفة التي تشكّل ببراعة. يُنظر إليه على أنه رمز قوي للحظ السعيد والازدهار في ثقافة الفنغ شوي.</p>
+                    </div>
+
+                    <div class="tab-pane" id="content2">
+                        <ul>
+                            <!-- معلومات العناية بعصا موسى -->
+                            <li><strong>الإضاءة:</strong> يفضل الضوء الساطع غير المباشر. يجب تجنب أشعة الشمس المباشرة التي قد تسبب حروقاً في الأوراق وتغير لونها إلى الأصفر.</li>
+                            <li><strong>الري (في الماء):</strong> يجب تغيير الماء مرة واحدة أسبوعياً على الأقل (كل 7-10 أيام) واستخدام مياه مفلترة، مياه الأمطار، أو مياه تركنا في الهواء ليوم واحد للتخلص من الكلور. يجب أن تبقى الجذور مغمورة.</li>
+                            <li><strong>الري (في التربة):</strong> يجب الحفاظ على التربة رطبة ولكن ليس مشبعة بالمياه، مع التأكد من وجود تصريف جيد.</li>
+                            <li><strong>التسميد:</strong> يمكن إضافة قطرة أو اثنتين من سماد سائل مخفف جداً مرة كل شهرين إذا كانت مزروعة في الماء، ومرة شهرياً إذا كانت مزروعة في التربة خلال فصلي الربيع والصيف.</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-pane" id="content3">
+                        <ul>
+                            <!-- فوائد عصا موسى -->
+                            <li><strong>رمز الحظ:</strong> في ثقافة الفنغ شوي، يُعتقد أنه يجلب الثروة والسعادة والحب وطول العمر، خاصة عند تقديمه كهدية.</li>
+                            <li><strong>سهولة التشكيل:</strong> يمكن تشكيل سيقانه في دوامات أو أشكال شبكية أو مستقيمة، مما يجعله قطعة فنية حية.</li>
+                            <li><strong>المتانة:</strong> نبات شديد التحمل ويتطلب الحد الأدنى من العناية مقارنة بالعديد من النباتات المنزلية الأخرى.</li>
+                            <li><strong>تنقية الهواء:</strong> يساهم في تحسين جودة الهواء الداخلي.</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-pane" id="content4">
+                        <p>
+                            <strong>الموطن الأصلي:</strong> غرب إفريقيا الاستوائية (الكاميرون).<br>
+                            <strong>ملحوظة الفنغ شوي:</strong> عدد السيقان يمثل معاني مختلفة في الفنغ شوي، فـ (3 سيقان) تعني السعادة، و(5 سيقان) تعني الصحة، و(8 سيقان) تعني الثروة والازدهار.<br>
+                            <strong>الاسم العلمي:</strong> <span dir="ltr">Dracaena sanderiana</span> (عائلة الأسباراغاسيا - <span dir="ltr">Asparagaceae</span>).
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- زر العودة -->
+            <a href="index.html#Bamboo" class="back">← العودة إلى المعرض</a>
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- تعريف ترميز الأحرف -->
+    <meta charset="UTF-8">
+
+    <!-- ضبط العرض ليتناسب مع الشاشات المختلفة -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- عنوان الصفحة -->
+    <title>تفاصيل نبات المونستيرا (Monstera)</title>
+
+    <!-- خط Cairo من Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;800&display=swap" rel="stylesheet">
+
+    <!-- ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="details.css">
+    <link rel="icon" href="images/icon3.ico" type="image/x-icon">
+
+</head>
+<body>
+
+    <!-- القسم الرئيسي لعرض تفاصيل النبات -->
+    <section class="details">
+
+        <!-- قسم الصور (المعرض) -->
+        <div class="image-section">
+
+            <!-- أزرار radio للتحكم في عرض الصور -->
+            <input type="radio" name="gallery" id="img1" checked>
+            <input type="radio" name="gallery" id="img2">
+            <input type="radio" name="gallery" id="img3">
+
+            <!-- الصورة الرئيسية المعروضة -->
+            <div class="main-photo">
+                <div class="photo photo1" style="background-image: url(images/monstera1.png);"></div>
+                <div class="photo photo2" style="background-image: url(images/monstera2f.png);"></div>
+                <div class="photo photo3" style="background-image: url(images/RealisticMonstera.png);"></div>
+            </div>
+
+            <!-- الصور المصغرة (thumbnails) -->
+            <div class="thumbnails">
+                <label for="img1">
+                    <img src="images/monstera1.png" alt="صورة المونستيرا 1">
+                </label>
+                <label for="img2">
+                    <img src="images/monstera2f.png" alt="صورة المونستيرا 2">
+                </label>
+                <label for="img3">
+                    <img src="images/RealisticMonstera.png" alt="صورة المونستيرا 3">
+                </label>
+            </div>
+
+        </div>
+
+        <!-- قسم المعلومات النصية -->
+        <div class="info">
+
+            <!-- اسم النبات -->
+            <h1>المونستيرا (Monstera)</h1>
+
+            <!-- تصنيف النبات -->
+            <p class="category">نبات استوائي / ورقي كبير / متسلق</p>
+
+            <!-- نظام التبويبات -->
+            <div class="tabs">
+
+                <!-- تبويب الوصف -->
+                <input type="radio" name="tab" id="tab1" checked>
+                <label for="tab1">الوصف</label>
+
+                <!-- تبويب نصائح العناية -->
+                <input type="radio" name="tab" id="tab2">
+                <label for="tab2">نصائح العناية</label>
+
+                <!-- تبويب الفوائد -->
+                <input type="radio" name="tab" id="tab3">
+                <label for="tab3">الفوائد</label>
+
+                <!-- تبويب معلومات عامة -->
+                <input type="radio" name="tab" id="tab4">
+                <label for="tab4">معلومات عامة</label>
+
+                <!-- محتوى التبويبات -->
+                <div class="tab-content">
+
+                    <!-- محتوى تبويب الوصف -->
+                    <div class="tab-pane" id="content1">
+                        <p>
+                            تُعرف المونستيرا ديليشوزا (Monstera Deliciosa) بأوراقها الكبيرة اللامعة والمنقسمة أو المثقوبة بشكل مميز،
+                            ولذلك تُلقب بـ "نبتة الجبنة السويسرية".
+                            وهي نبات استوائي شهير يضيف لمسة من الأجواء الغابة إلى المساحات الداخلية.
+                        </p>
+                    </div>
+
+                    <!-- محتوى تبويب نصائح العناية -->
+                    <div class="tab-pane" id="content2">
+                        <ul>
+                            <li><strong>الإضاءة:</strong> إضاءة ساطعة غير مباشرة هي الأفضل لنمو جيد وتشكيل الثقوب.</li>
+                            <li><strong>الري:</strong> تُرطب التربة باستمرار مع السماح للجزء العلوي بالجفاف بين الريّات.</li>
+                            <li><strong>الرطوبة:</strong> تحب الرطوبة العالية ويفضل رش الأوراق.</li>
+                            <li><strong>الدعم:</strong> تحتاج إلى عمود طحلب (Moss Pole) لدعم الجذور الهوائية.</li>
+                        </ul>
+                    </div>
+
+                    <!-- محتوى تبويب الفوائد -->
+                    <div class="tab-pane" id="content3">
+                        <ul>
+                            <li><strong>جمالية استوائية:</strong> تضيف مظهراً جذاباً لديكور المنزل.</li>
+                            <li><strong>سهولة التكاثر:</strong> يمكن إكثارها بقصاصات الساق.</li>
+                            <li><strong>النمو السريع:</strong> تنمو بسرعة في الظروف المناسبة.</li>
+                        </ul>
+                    </div>
+
+                    <!-- محتوى تبويب المعلومات العامة -->
+                    <div class="tab-pane" id="content4">
+                        <p>
+                            <strong>الموطن الأصلي:</strong> جنوب المكسيك وأمريكا الوسطى.<br>
+                            <strong>الاسم الشائع:</strong> نبتة الجبنة السويسرية.<br>
+                            <strong>ملحوظة:</strong> الثقوب تساعد على مرور الضوء وتحمل الرياح.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- رابط الرجوع للمعرض -->
+            <a href="index.html#Monstera" class="back">← العودة إلى المعرض</a>
+
+        </div>
+    </section>
+
+</body>
+</html>

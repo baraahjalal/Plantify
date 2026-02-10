@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل نبات الكلاثيا (Calathea)</title>
+    <!-- تم إبقاء خط Cairo لتحسين مظهر الخطوط العربية -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="details.css">
+    <link rel="icon" href="images/icon3.ico" type="image/x-icon">
+
+</head>
+<body>
+
+    <!-- الكلاس الرئيسي للتفاصيل -->
+    <section class="details">
+        
+        <!-- قسم الصورة ومعرض الصور المصغرة -->
+        <div class="image-section">
+            <!-- مدخلات مخفية للتحكم في معرض الصور -->
+            <input type="radio" name="gallery" id="img1" checked>
+            <input type="radio" name="gallery" id="img2">
+            <input type="radio" name="gallery" id="img3">
+
+            <!-- الصورة الرئيسية (تتغير بالـ CSS) -->
+            <div class="main-photo">
+                <div class="photo photo1" style="background-image: url(images/Calathea.jpg);"></div>
+                <div class="photo photo2" style="background-image: url(images/Calathea3.jpg);"></div>
+                <div class="photo photo3" style="background-image: url(images/Calathea4.jpg);"></div>
+            </div>
+
+            <!-- الصور المصغرة -->
+            <div class="thumbnails">
+                <label for="img1"><img src="images/Calathea.jpg" alt="الكلاثيا 1"></label>
+                <label for="img2"><img src="images/Calathea3.jpg" alt="الكلاثيا 2"></label>
+                <label for="img3"><img src="images/Calathea4.jpg" alt="الكلاثيا 3"></label>
+            </div>
+        </div>
+
+        <!-- قسم معلومات النبات -->
+        <div class="info">
+            <h1>الكلاثيا (Calathea)</h1>
+            <p class="category">نبات استوائي / ورقي منقوش / يحب الرطوبة</p>
+
+            <!-- تبويبات باستخدام radio -->
+            <div class="tabs">
+                <input type="radio" name="tab" id="tab1" checked>
+                <label for="tab1">الوصف</label>
+
+                <input type="radio" name="tab" id="tab2">
+                <label for="tab2">نصائح العناية</label>
+
+                <input type="radio" name="tab" id="tab3">
+                <label for="tab3">الفوائد</label>
+
+                <input type="radio" name="tab" id="tab4">
+                <label for="tab4">معلومات عامة</label>
+
+                <div class="tab-content">
+                    <div class="tab-pane" id="content1">
+                        <p>الكلاثيا هي نباتات استوائية مذهلة تُعرف بأنماطها وألوانها المعقدة على الأوراق، حيث غالبًا ما تكون الأجزاء السفلية من الأوراق ذات لون بنفسجي عميق. تنتمي إلى عائلة "نباتات الصلاة" (Prayer Plants).</p>
+                    </div>
+
+                    <div class="tab-pane" id="content2">
+                        <ul>
+                            <!-- معلومات العناية بالكلاثيا -->
+                            <li><strong>الإضاءة:</strong> تفضل الإضاءة المنخفضة إلى المتوسطة غير المباشرة. الضوء المباشر يحرق الأوراق ويفقدها لونها.</li>
+                            <li><strong>الري:</strong> تحب التربة الرطبة بشكل دائم (ولكن ليست مشبعة). استخدم ماء مقطراً أو ممطرًا لتجنب بقع الأملاح على الأوراق.</li>
+                            <li><strong>الرطوبة:</strong> تحتاج إلى رطوبة عالية جداً لتجنب جفاف حواف الأوراق.</li>
+                            <li><strong>حركة الأوراق:</strong> ترفع أوراقها ليلاً وتخفضها نهاراً في استجابة للضوء (تُعرف بـ Nyctinasty).</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-pane" id="content3">
+                        <ul>
+                            <!-- فوائد الكلاثيا -->
+                            <li><strong>أوراق فنية:</strong> تعتبر قطعة فنية طبيعية بفضل تصميم أوراقها المعقد.</li>
+                            <li><strong>آمنة للحيوانات الأليفة:</strong> هي من النباتات القليلة غير السامة للقطط والكلاب.</li>
+                            <li><strong>مؤشر للرطوبة:</strong> تنبهك أوراقها الجافة أو المتعرجة فوراً إلى نقص الرطوبة.</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-pane" id="content4">
+                        <p>
+                            <strong>الموطن الأصلي:</strong> الغابات الاستوائية في أمريكا الوسطى والجنوبية.<br>
+                            <strong>ملحوظة:</strong> يُطلق عليها أحياناً اسم "نبات قوس قزح" لتنوع ألوانها.<br>
+                            <strong>أصناف شائعة:</strong> Calathea Ornata, Calathea Medallion, Calathea Rattlesnake.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- زر العودة -->
+            <a href="index.html#Calathea" class="back">← العودة إلى المعرض</a>
+        </div>
+    </section>
+
+</body>
+</html>

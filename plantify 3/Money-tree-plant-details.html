@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- ================== إعدادات الصفحة الأساسية ================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل شجرة المال (Money Tree)</title>
+
+    <!-- خط عربي (Cairo) -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;800&display=swap" rel="stylesheet">
+
+    <!-- ملف التنسيق الخاص بصفحات التفاصيل -->
+    <link rel="stylesheet" href="details.css">
+    <link rel="icon" href="images/icon3.ico" type="image/x-icon">
+
+</head>
+<body>
+
+    <!-- ================== قسم تفاصيل النبات ================== -->
+    <section class="details">
+
+        <!-- ====== قسم الصور (المعرض) ====== -->
+        <div class="image-section">
+
+            <!-- أزرار مخفية للتحكم في تغيير الصور -->
+            <input type="radio" name="gallery" id="img1" checked>
+            <input type="radio" name="gallery" id="img2">
+            <input type="radio" name="gallery" id="img3">
+
+            <!-- الصورة الرئيسية -->
+            <div class="main-photo">
+                <div class="photo photo1" style="background-image: url('images/Money Tree2.jpg');"></div>
+                <div class="photo photo2" style="background-image: url('images/Money Tree3.jpg');"></div>
+                <div class="photo photo3" style="background-image: url('images/Money Tree4.jpg');"></div>
+            </div>
+
+            <!-- الصور المصغرة (Thumbnails) -->
+            <div class="thumbnails">
+                <label for="img1">
+                    <img src="images/Money Tree2.jpg" alt="شجرة المال 1">
+                </label>
+                <label for="img2">
+                    <img src="images/Money Tree3.jpg" alt="شجرة المال 2">
+                </label>
+                <label for="img3">
+                    <img src="images/Money Tree4.jpg" alt="شجرة المال 3">
+                </label>
+            </div>
+        </div>
+
+        <!-- ====== قسم المعلومات ====== -->
+        <div class="info">
+
+            <!-- اسم النبات -->
+            <h1>شجرة المال (Money Tree - باكيرا)</h1>
+
+            <!-- تصنيف النبات -->
+            <p class="category">شجرة منزلية / رمز للحظ الجيد / سهلة العناية</p>
+
+            <!-- ====== التبويبات (Tabs) ====== -->
+            <div class="tabs">
+
+                <!-- أزرار التحكم بالتبويبات -->
+                <input type="radio" name="tab" id="tab1" checked>
+                <label for="tab1">الوصف</label>
+
+                <input type="radio" name="tab" id="tab2">
+                <label for="tab2">نصائح العناية</label>
+
+                <input type="radio" name="tab" id="tab3">
+                <label for="tab3">الفوائد</label>
+
+                <input type="radio" name="tab" id="tab4">
+                <label for="tab4">معلومات عامة</label>
+
+                <!-- ====== محتوى التبويبات ====== -->
+                <div class="tab-content">
+
+                    <!-- وصف النبات -->
+                    <div class="tab-pane" id="content1">
+                        <p>
+                            شجرة المال (Pachira aquatica) هي نبات منزلي شهير يتميز بساقه
+                            المضفرة وأوراقه الخضراء الزاهية، وتُعد رمزاً للحظ الجيد
+                            والرخاء في ثقافة الفنغ شوي.
+                        </p>
+                    </div>
+
+                    <!-- نصائح العناية -->
+                    <div class="tab-pane" id="content2">
+                        <ul>
+                            <li><strong>الإضاءة:</strong> إضاءة ساطعة غير مباشرة، وتتحمل الإضاءة الضعيفة.</li>
+                            <li><strong>الري:</strong> الري عند جفاف سطح التربة مع تصريف ممتاز.</li>
+                            <li><strong>التدوير:</strong> تدوير الأصيص أسبوعياً لنمو متوازن.</li>
+                            <li><strong>التقليم:</strong> قص الأوراق الصفراء للحفاظ على الشكل الصحي.</li>
+                        </ul>
+                    </div>
+
+                    <!-- فوائد النبات -->
+                    <div class="tab-pane" id="content3">
+                        <ul>
+                            <li><strong>رمز للحظ:</strong> تُهدى لجلب الرخاء في المنازل والمكاتب.</li>
+                            <li><strong>تنقية الهواء:</strong> تساهم في تحسين جودة الهواء الداخلي.</li>
+                            <li><strong>مظهر فريد:</strong> ساقها المضفرة تمنحها طابعاً أنيقاً.</li>
+                        </ul>
+                    </div>
+
+                    <!-- معلومات عامة -->
+                    <div class="tab-pane" id="content4">
+                        <p>
+                            <strong>الموطن الأصلي:</strong> أمريكا الوسطى والجنوبية.<br>
+                            <strong>سبب التضفير:</strong> تضفير السيقان لأغراض جمالية وتجارية.<br>
+                            <strong>معلومة:</strong> يعتقد أن تضفير الساق يساعد على حفظ الحظ بداخلها.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- زر العودة للمعرض -->
+            <a href="index.html#Money-tree-plant" class="back">
+                ← العودة إلى المعرض
+            </a>
+
+        </div>
+    </section>
+
+</body>
+</html>

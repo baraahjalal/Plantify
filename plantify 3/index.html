@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- إعداد الترميز ودعم اللغة العربية -->
+    <meta charset="UTF-8">
+
+    <!-- ضبط العرض ليكون متجاوب مع جميع الشاشات -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- عنوان الصفحة -->
+    <title>Plantify - العربية</title>
+
+    <!-- ملف التنسيقات الأساسي -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- استيراد خط Cairo العربي -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- تنسيقات بطاقات النباتات -->
+    <link rel="stylesheet" href="cards.css">
+
+    <!-- مكتبة أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- تنسيقات الفوتر -->
+    <link rel="stylesheet" href="footer.css">
+
+    <!-- تنسيقات شريط التنقل -->
+    <link rel="stylesheet" href="navBar.css">
+<link rel="icon" href="images/icon3.ico" type="image/x-icon">
+
+</head>
+
+<body>
+
+    <!-- ===================== -->
+    <!-- شريط التنقل العلوي -->
+    <!-- ===================== -->
+    <header class="navbar">
+
+        <!-- الشعار واسم الموقع -->
+        <div class="logo">
+            <img style="margin: 2px;" src="images/logo5.jpeg" alt="شعار بلانتيفاي" class="logo-img" />
+            <span class="logo-text">بلانتيفاي</span>
+        </div>
+
+        <!-- روابط التنقل الرئيسية -->
+        <nav class="nav-links">
+            <a href="index.html">الرئيسية</a>
+
+            <!-- قائمة منسدلة لتصنيفات النباتات -->
+            <div class="dropdown">
+                <button class="dropdown-btn">
+                    النباتات
+                    <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem; margin-right: 5px;"></i>
+                </button>
+
+                <!-- عناصر القائمة المنسدلة -->
+                <div class="dropdown-menu">
+                    <a href="#section-header" class="filter-link" data-filter="all">الكل</a>
+                    <a href="#section-header" class="filter-link" data-filter="internal">نباتات داخلية</a>
+                    <a href="#section-header" class="filter-link" data-filter="external">نباتات خارجية</a>
+                    <a href="#section-header" class="filter-link" data-filter="shade">نباتات ظل</a>
+                    <a href="#section-header" class="filter-link" data-filter="flowering">نباتات مزهرة</a>
+                    <a href="#section-header" class="filter-link" data-filter="succulents">نباتات العصاريات</a>
+                </div>
+            </div>
+
+            <!-- روابط إضافية -->
+            <a href="AboutUs.html">من نحن</a>
+            <a href="AboutUs.html#contact-us-section">اتصل بنا</a>
+        </nav>
+
+        <!-- أدوات الشريط (الوضع الليلي، البحث، الحساب) -->
+        <div class="navbar-actions">
+
+            <!-- زر تبديل الوضع الليلي / النهاري -->
+            <button id="theme-toggle-btn" class="theme-switch">
+                <span id="theme-icon"></span>
+            </button>
+
+            <!-- حاوية البحث -->
+            <div class="search-wrapper">
+                <!-- زر البحث -->
+                <button class="search-btn" aria-label="بحث">
+                    <img src="images/search (1).png"
+                         alt="بحث"
+                         class="action-icon"
+                         onerror="this.src='https://placehold.co/28x28?text=S'" />
+                </button>
+
+                <!-- حقل إدخال البحث -->
+                <input type="text" class="search-input" placeholder="اكتب للبحث...">
+            </div>
+
+            <!-- رابط الملف الشخصي -->
+            <a href="user.html" style="display: inline-block;">
+                <button class="cart" aria-label="الملف الشخصي">
+                    <img src="images/profile.png" alt="الملف الشخصي" class="action-icon" />
+                </button>
+            </a>
+
+        </div>
+    </header>
+
+    <!-- ===================== -->
+    <!-- قسم الهيرو (الواجهة الرئيسية) -->
+    <!-- ===================== -->
+    <section class="hero">
+
+        <div class="overlap-group">
+            <!-- صورة الخلفية -->
+            <img class="hero-BG" src="images/BackGroundImg.png" />
+
+            <!-- طبقة التعتيم السوداء -->
+            <div class="rectangle"></div>
+
+            <!-- محتوى النص والزر -->
+            <div class="BG">
+                <div class="text">
+                    <h1>النباتات هي<br> شـــغــفـــنــا</h1>
+                    <p>
+                        حتى إن لم تتقن فنَّ الزراعة،
+                        يبقى في وسعك أن تصنع بيئةً خضراء تزهو في منزلك.
+                    </p>
+                </div>
+
+                <!-- زر الانتقال إلى المعرض -->
+                <a href="#section-header" class="cta-btn">ابدأ الزراعة</a>
+            </div>
+        </div>
+    </section>
+
+<!-- ============================ -->
+<!-- قسم اكتشف النباتات المنزلية -->
+<!-- ============================ -->
+<div class="section-header" id="section-header">
+    <h2>اكتشف روعة النباتات المنزلية</h2>
+</div>
+
+<!-- حاوية البطاقات -->
+<div class="cards-wrapper" id="products-section">
+
+    <!-- بطاقة نبتة جلد النمر -->
+    <div class="plant-card" id="snake-plant" data-category="internal">
+        <div class="card-inner">
+            <div class="card-front">
+                <div class="plant-img" style="background-image: url(images/snake\ plant.jpg);"></div>
+                <h3 class="plant-name">نبتة جلد النمر</h3>
+                <p class="plant-category">نبات داخلي / منقي للهواء</p>
+                <div class="care-info">
+                    <div class="care-item"><span>☀️</span> إضاءة منخفضة</div>
+                    <div class="care-item"><span>💧</span> مرة أسبوعياً</div>
+                </div>
+            </div>
+            <div class="card-back">
+                <div class="background-box">
+                    <h3>جلد النمر</h3>
+                    <p>نبتة قوية تتحمل قلة الضوء والري، مثالية للمكاتب وغرف المعيشة، وتساعد في تنقية الهواء وتحسين الأجواء الداخلية.</p>
+                    <a href="snake-plant-details.html" class="info-btn">عرض التفاصيل ←</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- بطاقة نبتة زنبق السلام -->
+    <div class="plant-card" id="peace-lily" data-category="flowering">
+        <div class="card-inner">
+            <div class="card-front">
+                <div class="plant-img" style="background-image: url(images/Peace\ Lily2.jpg);"></div>
+                <h3 class="plant-name">نبتة زنبق السلام</h3>
+                <p class="plant-category">نبات مزهر / محب للظل</p>
+                <div class="care-info">
+                    <div class="care-item"><span>☀️</span> إضاءة غير مباشرة </div>
+                    <div class="care-item"><span>💧</span> ري معتدل </div>
+                </div>
+            </div>
+            <div class="card-back">
+                <div class="background-box">
+                    <h3>زنبق السلام</h3>
+                    <p>نبات أنيق بأزهار بيضاء جميلة، يحب الظل والرطوبة، ويعتبر من أفضل النباتات لتنقية الجو.</p>
+                    <a href="peace-lily-details.html" class="info-btn">عرض التفاصيل ←</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- بطاقة نبات الصبار -->
+    <div class="plant-card" id="cactus-plant" data-category="external">
+        <div class="card-inner">
+            <div class="card-front">
+                <div class="plant-img" style="background-image: url(images/Cactus.jpg);"></div>
+                <h3 class="plant-name">نبات الصبار</h3>
+                <p class="plant-category">نبات عصاري / مقاوم للجفاف</p>
+                <div class="care-info">
+                    <div class="care-item"><span>☀️</span> إضاءة مباشرة قوية</div>
+                    <div class="care-item"><span>💧</span> ري شهري خفيف</div>
+                </div>
+            </div>
+            <div class="card-back">
+                <div class="background-box">
+                    <h3>الصبار</h3>
+                    <p>نبات صحراوي قوي التحمل، يحتاج للشمس المباشرة ولا يتطلب الكثير من الماء. رائع للمبتدئين وللزراعة الخارجية والداخلية.</p>
+                    <a href="cactus-plant-details.html" class="info-btn">عرض التفاصيل ←</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- بطاقة نبتة مونستيرا -->
+    <div class="plant-card" id="Monstera" data-category="internal">
+        <div class="card-inner">
+            <div class="card-front">
+                <div class="plant-img" style="background-image: url(images/Monstera.jpg);"></div>
+                <h3 class="plant-name">نبتة مونستيرا</h3>
+                <p class="plant-category">نبات استوائي / أوراق مثقبة</p>
+                <div class="care-info">
+                    <div class="care-item"><span>☀️</span> إضاءة ساطعة غير مباشرة</div>
+                    <div class="care-item"><span>💧</span> ري غزير معتدل</div>
+                </div>
+            </div>
+            <div class="card-back">
+                <div class="background-box">
+                    <h3>مونستيرا</h3>
+                    <p>تتميز بأوراقها الكبيرة والمثقبة (جبنة سويسرية)، تضفي طابعاً استوائياً خلاباً على أي مساحة داخلية.</p>
+                    <a href="Monstera-details.html" class="info-btn">عرض التفاصيل ←</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- بطاقة نبتة اللافندر -->
+    <div class="plant-card" id="Lavender" data-category="external">
+        <div class="card-inner">
+            <div class="card-front">
+                <div class="plant-img" style="background-image: url(images/Lavender.jpg);"></div>
+                <h3 class="plant-name">نبتة اللافندر</h3>
+                <p class="plant-category">نبات عطري / يزهر صيفاً</p>
+                <div class="care-info">
+                    <div class="care-item"><span>☀️</span> إضاءة شمس كاملة</div>
+                    <div class="care-item"><span>💧</span> ري خفيف</div>
+                </div>
+            </div>
+            <div class="card-back">
+                <div class="background-box">
+                    <h3>لافندر</h3>
+                    <p>نبتة عطرية بزهور بنفسجية ورائحة مهدئة، تحب الشمس المباشرة والتربة جيدة التصريف. يفضل زراعتها خارجياً.</p>
+                    <a href="Lavender-details.html" class="info-btn">عرض التفاصيل ←</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- بطاقة صبار الكريسماس -->
+    <div class="plant-card" id="Christmas-flower-cactus" data-category="flowering">
+        <div class="card-inner">
+            <div class="card-front">
+                <div class="plant-img" style="background-image: url(images/Christmas\ flower\ cactus.jpg);"></div>
+                <h3 class="plant-name">صبار الكريسماس</h3>
+                <p class="plant-category">نبات مزهر شتوي</p>
+                <div class="care-info">
+                    <div class="care-item"><span>☀️</span> إضاءة ساطعة غير مباشرة</div>
+                    <div class="care-item"><span>💧</span> ري معتدل</div>
+                </div>
+            </div>
+            <div class="card-back">
+                <div class="background-box">
+                    <h3>صبار الكريسماس</h3>
+                    <p>نبات عصاري يزهر في الشتاء بألوان زاهية، يحتاج لجو معتدل وبعيد عن أشعة الشمس المباشرة القوية.</p>
+                    <a href="Christmas-flower-cactus-details.html" class="info-btn">عرض التفاصيل ←</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- بطاقة نبتة الألوفيرا -->
+    <div class="plant-card" id="AloeVera" data-category="succulents">
+        <div class="card-inner">
+            <div class="card-front">
+                <div class="plant-img" style="background-image: url(images/Aloe\ Vera.jpg);"></div>
+                <h3 class="plant-name">نبتة الألوفيرا</h3>
+                <p class="plant-category">نبات طبي / عصاري</p>
+                <div class="care-info">
+                    <div class="care-item"><span>☀️</span> إضاءة ساطعة</div>
+                    <div class="care-item"><span>💧</span> ري قليل جداً</div>
+                </div>
+            </div>
+            <div class="card-back">
+                <div class="background-box">
+                    <h3>الألوفيرا</h3>
+                    <p>نبات الصبار الطبي الشهير، جل أوراقه مفيد للبشرة، سهل العناية ويحتاج القليل من الماء، يتحمل الجفاف.</p>
+                    <a href="AloeVera-details.html" class="info-btn">عرض التفاصيل ←</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- بطاقة صبار كرة الجولف -->
+    <div class="plant-card" id="golf-ball-cactus" data-category="succulents">
+        <div class="card-inner">
+            <div class="card-front">
+                <div class="plant-img" style="background-image: url(images/golf\ ball\ cactus.jpg);"></div>
+                <h3 class="plant-name">صبار كرة الجولف</h3>
+                <p class="plant-category">صبار دائري / بطيء النمو</p>
+                <div class="care-info">
+                    <div class="care-item"><span>☀️</span> إضاءة صباحية</div>
+                    <div class="care-item"><span>💧</span> ري موسمي</div>
+                </div>
+            </div>
+            <div class="card-back">
+                <div class="background-box">
+                    <h3>صبار كرة الجولف</h3>
+                    <p>صبار صغير كروي الشكل، بطيء النمو جداً ومثالي للأحواض الصغيرة والديكور المكتبي.</p>
+                    <a href="golf-ball-cactus-details.html" class="info-btn">عرض التفاصيل ←</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- بطاقة نبتة فيلوديندرون -->
+    <div class="plant-card" id="Philodendron" data-category="internal">
+        <div class="card-inner">
+            <div class="card-front">
+                <div class="plant-img" style="background-image: url(images/Philodendron.jpg);"></div>
+                <h3 class="plant-name">نبتة فيلوديندرون</h3>
+                <p class="plant-category">نبات متسلق / سهل العناية</p>
+                <div class="care-info">
+                    <div class="care-item"><span>☀️</span> إضاءة متوسطة</div>
+                    <div class="care-item"><span>💧</span> ري معتدل</div>
+                </div>
+            </div>
+            <div class="card-back">
+                <div class="background-box">
+                    <h3>فيلوديندرون</h3>
+                    <p>نبات ورقي جميل وسريع النمو، يتكيف جيداً مع ظروف الإضاءة المنزلية المختلفة، ويمكن تدليته أو تسلقيه.</p>
+                    <a href="Philodendron-details.html" class="info-btn">عرض التفاصيل ←</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- بطاقة نبتة اليوكا -->
+    <div class="plant-card" id="Yucca" data-category="external">
+        <div class="card-inner">
+            <div class="card-front">
+                <div class="plant-img" style="background-image: url(images/Yucca3.jpg);"></div>
+                <h3 class="plant-name">نبتة اليوكا</h3>
+                <p class="plant-category">نبات مقاوم / كبير الحجم</p>
+                <div class="care-info">
+                    <div class="care-item"><span>☀️</span> إضاءة شمس كاملة</div>
+                    <div class="care-item"><span>💧</span> ري عميق متباعد</div>
+                </div>
+            </div>
+            <div class="card-back">
+                <div class="background-box">
+                    <h3>اليوكا</h3>
+                    <p>نبتة ذات جذع خشبي وأوراق رمحية، تتحمل الجفاف وتضيف لمسة صحراوية أنيقة. مثالية للمساحات الكبيرة.</p>
+                    <a href="Yucca-details.html" class="info-btn">عرض التفاصيل ←</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- بطاقة نبتة بوثوس -->
+    <div class="plant-card" id="Pothos" data-category="shade">
+        <div class="card-inner">
+            <div class="card-front">
+                <div class="plant-img" style="background-image: url(images/Pothos2.jpg);"></div>
+                <h3 class="plant-name">نبتة بوثوس</h3>
+                <p class="plant-category">نبات متدلي / منقي للهواء</p>
+                <div class="care-info">
+                    <div class="care-item"><span>☀️</span> إضاءة متوسطة</div>
+                    <div class="care-item"><span>💧</span> عند جفاف التربة</div>
+                </div>
+            </div>
+            <div class="card-back">
+                <div class="background-box">
+                    <h3>بوثوس</h3>
+                    <p>يُعرف أيضاً بقلب عبدالوهاب، نبات متدلي سهل العناية جداً وينقي الهواء بفاعلية. يتحمل الإضاءة المنخفضة.</p>
+                    <a href="Pothos-details.html" class="info-btn">عرض التفاصيل ←</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- بطاقة نبتة الكلاثيا -->
+    <div class="plant-card" id="Calathea" data-category="shade">
+        <div class="card-inner">
+            <div class="card-front">
+                <div class="plant-img" style="background-image: url(images/Calathea5.jpg);"></div>
+                <h3 class="plant-name">نبتة الكلاثيا</h3>
+                <p class="plant-category">نبات أوراق ملونة / محب للرطوبة</p>
+                <div class="care-info">
+                    <div class="care-item"><span>☀️</span> إضاءة ظل خفيف</div>
+                    <div class="care-item"><span>💧</span> ري مستمر</div>
+                </div>
+            </div>
+            <div class="card-back">
+                <div class="background-box">
+                    <h3>الكلاثيا</h3>
+                    <p>تتميز بأوراقها المزخرفة التي تتحرك مع الضوء، تحتاج لرطوبة عالية وعناية خاصة بالحفاظ على التربة رطبة دائماً.</p>
+                    <a href="Calathea-details.html" class="info-btn">عرض التفاصيل ←</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- بطاقة شجرة المال -->
+    <div class="plant-card" id="Money-tree-plant" data-category="internal">
+        <div class="card-inner">
+            <div class="card-front">
+                <div class="plant-img" style="background-image: url(images/Money\ tree\ plant.jpg);"></div>
+                <h3 class="plant-name">شجرة المال</h3>
+                <p class="plant-category">نبات زينة / الحظ السعيد</p>
+                <div class="care-info">
+                    <div class="care-item"><span>☀️</span> إضاءة ساطعة غير مباشرة</div>
+                    <div class="care-item"><span>💧</span> ري عميق</div>
+                </div>
+            </div>
+            <div class="card-back">
+                <div class="background-box">
+                    <h3>شجرة المال</h3>
+                    <p>نبتة الحظ الشهيرة، تتميز بجذعها المضفر، تفضل الأجواء المضيئة والري عند جفاف سطح التربة.</p>
+                    <a href="Money-tree-plant-details.html" class="info-btn">عرض التفاصيل ←</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- بطاقة نبتة عصا موسى -->
+    <div class="plant-card" id="Bamboo" data-category="shade">
+        <div class="card-inner">
+            <div class="card-front">
+                <div class="plant-img" style="background-image: url(images/Bamboo.jpg);"></div>
+                <h3 class="plant-name">نبتة عصا موسى</h3>
+                <p class="plant-category">نبات مائي / الحظ السعيد</p>
+                <div class="care-info">
+                    <div class="care-item"><span>☀️</span> إضاءة متوسطة</div>
+                    <div class="care-item"><span>💧</span> تغيير الماء أسبوعياً</div>
+                </div>
+            </div>
+            <div class="card-back">
+                <div class="background-box">
+                    <h3>عصا موسى</h3>
+                    <p>نبات البامبو المائي، يرمز للحظ السعيد في الفنغ شوي، ويمكن زراعته في الماء فقط أو في تربة خفيفة.</p>
+                    <a href="Bamboo-details.html" class="info-btn">عرض التفاصيل ←</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- بطاقة نبتة هويا كيري -->
+    <div class="plant-card" id="Hoya-kerri-plant" data-category="succulents">
+        <div class="card-inner">
+            <div class="card-front">
+                <div class="plant-img" style="background-image: url(images/Hoya\ Kerrii6.jpg);"></div>
+                <h3 class="plant-name">نبتة هويا كيري</h3>
+                <p class="plant-category">نبات القلب / عصاري</p>
+                <div class="care-info">
+                    <div class="care-item"><span>☀️</span> إضاءة ساطعة</div>
+                    <div class="care-item"><span>💧</span> ري قليل جداً</div>
+                </div>
+            </div>
+            <div class="card-back">
+                <div class="background-box">
+                    <h3>هويا كيري</h3>
+                    <p>نبتة الحب بأوراقها القلبية السميكة، بطيئة النمو وتعتبر هدية مثالية للمناسبات. تصنف كنبات عصاري.</p>
+                    <a href="Hoya-kerri-plant-details.html" class="info-btn">عرض التفاصيل ←</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+<!-- ============================ -->
+<!-- قسم الفوتر Footer -->
+<!-- ============================ -->
+<footer class="footer-container">
+    <div class="footer-content">
+
+        <!-- 1. شعار الموقع فقط -->
+        <div class="footer-section footer-logo-section">
+            <!-- صورة الشعار -->
+            <img src="images/logo5.jpeg" alt="شعار بلانتيفاي" class="logo-img" />
+        </div>
+        
+        <!-- 2. قسم من نحن -->
+        <div class="footer-section footer-about">
+            <h4>نبتة حياتك</h4>
+            <p>موقع بلانتيفاي هو وجهتك الأولى لجميع مستلزمات النباتات الداخلية والخارجية. نحن نؤمن بأن الطبيعة يجب أن تكون جزءاً من حياتك اليومية، ونسعى لتوفير أجود المنتجات والإرشادات لبيئة خضراء مستدامة.</p>
+            <p>مهمتنا هي إلهامك لخلق مساحتك الخضراء الخاصة.</p>
+        </div>
+
+        <!-- 3. معلومات الاتصال -->
+        <div class="footer-section footer-contact">
+            <h4>تواصل معنا</h4>
+            <ul>
+                <li><a href="mailto:info@plantify.com">البريد الإلكتروني: info@plantify.com</a></li>
+                <li><a href="tel:+218912957857">هاتف/واتساب: +218912957857</a></li>
+                <li>العنوان: مبنى النباتات الخضراء، شارع الطبيعة، طرابلس ليبيا</li>
+                <li>ساعات العمل: من 9 صباحاً حتى 6 مساءً</li>
+            </ul>
+        </div>
+
+        <!-- 4. وسائل التواصل الاجتماعي -->
+        <div class="footer-section footer-social">
+            <h4>تابعنا</h4>
+            <p>انضم إلينا في رحلتنا الخضراء على شبكات التواصل الاجتماعي للحصول على أحدث النصائح والعروض.</p>
+            <div class="social-icons">
+                <a href="https://facebook.com" class="social-icon" aria-label="facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://instagram.com" class="social-icon" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://twitter.com" class="social-icon" aria-label="twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://pinterest.com" class="social-icon" aria-label="pinterest"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- شريط حقوق الملكية -->
+    <div class="footer-copyright cairo">
+        <p>&copy; <span id="year">2025</span> بلانتيفاي. جميع الحقوق محفوظة.</p>
+        <p class="footer-team">
+            🌱  Built by three minds, one green vision <br>
+            Baraah · Fouz · Rawan
+        </p>
+    </div>
+</footer>
+
+<!-- ============================ -->
+<!-- سكريبتات الموقع -->
+<!-- ============================ -->
+<script src="script.js"></script>
+<script src="main.js"></script>
+<script src="darkMode.js"></script>
+</body>
+</html>

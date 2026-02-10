@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- إعداد الترميز ودعم اللغة العربية -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- عنوان الصفحة -->
+    <title>تفاصيل نبات زنبق السلام (Peace Lily)</title>
+
+    <!-- خط Cairo العربي -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;800&display=swap" rel="stylesheet">
+
+    <!-- ملف التنسيقات الخاص بصفحات التفاصيل -->
+    <link rel="stylesheet" href="details.css">
+    <link rel="icon" href="images/icon3.ico" type="image/x-icon">
+
+</head>
+<body>
+
+<!-- القسم الرئيسي لصفحة تفاصيل النبات -->
+<section class="details">
+
+    <!-- قسم الصور (المعرض) -->
+    <div class="image-section">
+
+        <!-- أزرار مخفية للتحكم في تغيير الصور -->
+        <input type="radio" name="gallery" id="img1" checked>
+        <input type="radio" name="gallery" id="img2">
+        <input type="radio" name="gallery" id="img3">
+
+        <!-- الصورة الرئيسية -->
+        <div class="main-photo">
+            <div class="photo photo1" style="background-image: url(images/Peace\ Lily.jpg);"></div>
+            <div class="photo photo2" style="background-image: url(images/Peace\ Lily2.jpg);"></div>
+            <div class="photo photo3" style="background-image: url(images/Peace\ Lily3.jpg);"></div>
+        </div>
+
+        <!-- الصور المصغرة -->
+        <div class="thumbnails">
+            <label for="img1">
+                <img src="images/Peace Lily.jpg" alt="صورة زنبق السلام 1">
+            </label>
+            <label for="img2">
+                <img src="images/Peace Lily2.jpg" alt="صورة زنبق السلام 2">
+            </label>
+            <label for="img3">
+                <img src="images/Peace Lily3.jpg" alt="صورة زنبق السلام 3">
+            </label>
+        </div>
+    </div>
+
+    <!-- قسم المعلومات النصية -->
+    <div class="info">
+
+        <!-- اسم النبات -->
+        <h1>زنبق السلام (Peace Lily)</h1>
+
+        <!-- تصنيف النبات -->
+        <p class="category">نبات داخلي / مزهر / منقي للهواء</p>
+
+        <!-- التبويبات -->
+        <div class="tabs">
+
+            <!-- أزرار التبويبات -->
+            <input type="radio" name="tab" id="tab1" checked>
+            <label for="tab1">الوصف</label>
+
+            <input type="radio" name="tab" id="tab2">
+            <label for="tab2">نصائح العناية</label>
+
+            <input type="radio" name="tab" id="tab3">
+            <label for="tab3">الفوائد</label>
+
+            <input type="radio" name="tab" id="tab4">
+            <label for="tab4">معلومات عامة</label>
+
+            <!-- محتوى التبويبات -->
+            <div class="tab-content">
+
+                <!-- تبويب الوصف -->
+                <div class="tab-pane" id="content1">
+                    <p>
+                        زنبق السلام (Spathiphyllum) هو نبات استوائي دائم الخضرة يشتهر بأناقة أوراقه الداكنة
+                        وأزهاره البيضاء المميزة، ويُعد من أفضل النباتات المنزلية لتنقية الهواء.
+                    </p>
+                </div>
+
+                <!-- تبويب العناية -->
+                <div class="tab-pane" id="content2">
+                    <ul>
+                        <li><strong>الإضاءة:</strong> إضاءة ساطعة غير مباشرة.</li>
+                        <li><strong>الري:</strong> ري منتظم مع تجنب تشبع التربة بالماء.</li>
+                        <li><strong>الرطوبة:</strong> يفضل الأجواء الرطبة.</li>
+                        <li><strong>الحرارة:</strong> بين 18 و 29 درجة مئوية.</li>
+                        <li><strong>التسميد:</strong> مرة شهرياً في الربيع والصيف.</li>
+                    </ul>
+                </div>
+
+                <!-- تبويب الفوائد -->
+                <div class="tab-pane" id="content3">
+                    <ul>
+                        <li><strong>تنقية الهواء:</strong> يزيل السموم مثل الفورمالديهايد.</li>
+                        <li><strong>جمالي:</strong> يضفي إحساسًا بالهدوء والأناقة.</li>
+                        <li><strong>سهل الملاحظة:</strong> أوراقه تذبل عند الحاجة للري.</li>
+                    </ul>
+                </div>
+
+                <!-- تبويب المعلومات العامة -->
+                <div class="tab-pane" id="content4">
+                    <p>
+                        <strong>الموطن الأصلي:</strong> المناطق الاستوائية.<br>
+                        <strong>اسم آخر:</strong> الشراع الأبيض.<br>
+                        <strong>تنبيه:</strong> سام بشكل خفيف للأطفال والحيوانات الأليفة.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- رابط الرجوع للمعرض -->
+        <a href="index.html#peace-lily" class="back">← العودة إلى المعرض</a>
+
+    </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل نبات الألوفيرا (الصبار الطبي)</title>
+    <!-- تم إبقاء خط Cairo لتحسين مظهر الخطوط العربية -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="details.css">
+    <link rel="icon" href="images/icon3.ico" type="image/x-icon">
+
+</head>
+<body>
+
+    <!-- الكلاس الرئيسي للتفاصيل -->
+    <section class="details">
+        
+        <!-- قسم الصورة ومعرض الصور المصغرة -->
+        <div class="image-section">
+            <!-- مدخلات مخفية للتحكم في معرض الصور -->
+            <input type="radio" name="gallery" id="img1" checked>
+            <input type="radio" name="gallery" id="img2">
+            <input type="radio" name="gallery" id="img3">
+
+            <!-- الصورة الرئيسية (تتغير بالـ CSS) -->
+            <div class="main-photo">
+                <div class="photo photo1" style="background-image: url(images/alovera1.png);"></div>
+                <div class="photo photo2" style="background-image: url(images/alovera2.png);"></div>
+                <div class="photo photo3" style="background-image: url(images/alovera3.png);"></div>
+            </div>
+
+            <!-- الصور المصغرة -->
+            <div class="thumbnails">
+                <label for="img1"><img src="images/alovera1.png" alt="الألوفيرا 1"></label>
+                <label for="img2"><img src="images/alovera2.png" alt="الألوفيرا 2"></label>
+                <label for="img3"><img src="images/alovera3.png" alt="الألوفيرا 3"></label>
+            </div>
+        </div>
+
+        <!-- قسم معلومات النبات -->
+        <div class="info">
+            <h1>الألوفيرا (Aloe Vera - الصبار الطبي)</h1>
+            <p class="category">نبات عصاري / طبي / سهل العناية</p>
+
+            <!-- تبويبات باستخدام radio -->
+            <div class="tabs">
+                <input type="radio" name="tab" id="tab1" checked>
+                <label for="tab1">الوصف</label>
+
+                <input type="radio" name="tab" id="tab2">
+                <label for="tab2">نصائح العناية</label>
+
+                <input type="radio" name="tab" id="tab3">
+                <label for="tab3">الفوائد</label>
+
+                <input type="radio" name="tab" id="tab4">
+                <label for="tab4">معلومات عامة</label>
+
+                <div class="tab-content">
+                    <div class="tab-pane" id="content1">
+                        <p>الألوفيرا (الصبار الطبي) هو نبات عصاري مشهور بأوراقه السميكة واللحمية التي تحتوي على مادة هلامية شفافة. يستخدم هذا الهلام منذ آلاف السنين لخصائصه الطبية والجمالية.</p>
+                    </div>
+
+                    <div class="tab-pane" id="content2">
+                        <ul>
+                            <!-- معلومات العناية بالألوفيرا -->
+                            <li><strong>الإضاءة:</strong> إضاءة ساطعة ضرورية، ويفضل نافذة مشمسة.</li>
+                            <li><strong>الري:</strong> مثل الصبار، الري القليل هو الأفضل. اترك التربة تجف تماماً بين فترات الري.</li>
+                            <li><strong>التكاثر:</strong> تنتج الألوفيرا صغارًا تُسمى "الفسائل" حول قاعدة النبات الأم، ويمكن فصلها وزراعتها.</li>
+                            <li><strong>التربة:</strong> يجب استخدام مزيج تربة مخصص للعصاريات أو الصبار.</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-pane" id="content3">
+                        <ul>
+                            <!-- فوائد الألوفيرا -->
+                            <li><strong>علاج الحروق:</strong> يُستخدم الهلام المستخرج من الأوراق لتهدئة حروق الشمس والحروق الطفيفة.</li>
+                            <li><strong>مرطب للبشرة:</strong> يساعد في ترطيب وتغذية البشرة والشعر.</li>
+                            <li><strong>تنقية الهواء:</strong> يساهم في تنقية الهواء من بعض الملوثات الضارة مثل الفورمالديهايد.</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-pane" id="content4">
+                        <p>
+                            <strong>الموطن الأصلي:</strong> شبه الجزيرة العربية والمناطق الجافة.<br>
+                            <strong>التخزين:</strong> بمجرد قطف ورقة، يمكن تخزينها في الثلاجة (مع تغطية الجزء المقطوع) للاستخدام المستقبلي.<br>
+                            <strong>ملحوظة:</strong> الهلام الداخلي آمن، لكن مادة اللاتكس الصفراء الموجودة تحت الجلد مباشرة يمكن أن تكون مليّنة.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- زر العودة -->
+            <a href="index.html#AloeVera" class="back">← العودة إلى المعرض</a>
+        </div>
+    </section>
+
+</body>
+</html>

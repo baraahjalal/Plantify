@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- إعداد الترميز لدعم اللغة العربية -->
+    <meta charset="UTF-8">
+
+    <!-- ضبط العرض ليتناسب مع جميع الشاشات -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- عنوان الصفحة -->
+    <title>تفاصيل نبات هويا كيري (Hoya Kerrii)</title>
+
+    <!-- استيراد خط Cairo -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;800&display=swap" rel="stylesheet">
+
+    <!-- ملف تنسيق صفحة التفاصيل -->
+    <link rel="stylesheet" href="details.css">
+    <link rel="icon" href="images/icon3.ico" type="image/x-icon">
+
+</head>
+<body>
+
+    <!-- القسم الرئيسي لصفحة التفاصيل -->
+    <section class="details">
+
+        <!-- قسم عرض الصور -->
+        <div class="image-section">
+
+            <!-- أزرار راديو للتحكم بتبديل الصور -->
+            <input type="radio" name="gallery" id="img1" checked>
+            <input type="radio" name="gallery" id="img2">
+            <input type="radio" name="gallery" id="img3">
+
+            <!-- الصورة الرئيسية -->
+            <div class="main-photo">
+                <div class="photo photo1" style="background-image: url(images/Hoya\ Kerrii2.jpg);"></div>
+                <div class="photo photo2" style="background-image: url(images/Hoya\ Kerrii4.jpg);"></div>
+                <div class="photo photo3" style="background-image: url(images/Hoya\ kerri\ plant.jpg);"></div>
+            </div>
+
+            <!-- الصور المصغرة (Thumbnails) -->
+            <div class="thumbnails">
+                <label for="img1">
+                    <img src="images/Hoya Kerrii2.jpg" alt="هويا كيري 1">
+                </label>
+                <label for="img2">
+                    <img src="images/Hoya Kerrii4.jpg" alt="هويا كيري 2">
+                </label>
+                <label for="img3">
+                    <img src="images/Hoya kerri plant.jpg" alt="هويا كيري 3">
+                </label>
+            </div>
+        </div>
+
+        <!-- قسم معلومات النبات -->
+        <div class="info">
+
+            <!-- اسم النبات -->
+            <h1>هويا كيري (Hoya Kerrii - نبتة القلب)</h1>
+
+            <!-- تصنيف النبات -->
+            <p class="category">نبات متسلق / عصاري / مزهر / بطيء النمو</p>
+
+            <!-- التبويبات -->
+            <div class="tabs">
+
+                <!-- تبويب الوصف -->
+                <input type="radio" name="tab" id="tab1" checked>
+                <label for="tab1">الوصف</label>
+
+                <!-- تبويب العناية -->
+                <input type="radio" name="tab" id="tab2">
+                <label for="tab2">نصائح العناية</label>
+
+                <!-- تبويب الفوائد -->
+                <input type="radio" name="tab" id="tab3">
+                <label for="tab3">الفوائد</label>
+
+                <!-- تبويب معلومات عامة -->
+                <input type="radio" name="tab" id="tab4">
+                <label for="tab4">معلومات عامة</label>
+
+                <!-- محتوى التبويبات -->
+                <div class="tab-content">
+
+                    <!-- محتوى الوصف -->
+                    <div class="tab-pane" id="content1">
+                        <p>
+                            نبتة هويا كيري، أو "نبتة القلب"، تشتهر بأوراقها السميكة
+                            التي على شكل قلب. غالبًا ما تُباع كورقة واحدة مغروسة
+                            في التربة، لكنها نبات متسلق أو متدلي عند اكتمال نموه.
+                        </p>
+                    </div>
+
+                    <!-- محتوى نصائح العناية -->
+                    <div class="tab-pane" id="content2">
+                        <ul>
+                            <li><strong>الإضاءة:</strong> إضاءة ساطعة غير مباشرة.</li>
+                            <li><strong>الري:</strong> تترك التربة لتجف تمامًا بين الريات.</li>
+                            <li><strong>التزهير:</strong> تحتاج وقتًا وضوءًا كافيًا.</li>
+                            <li><strong>ملاحظة:</strong> الورقة المفردة لا تنمو غالبًا لنبتة كاملة.</li>
+                        </ul>
+                    </div>
+
+                    <!-- محتوى الفوائد -->
+                    <div class="tab-pane" id="content3">
+                        <ul>
+                            <li><strong>هدية رومانسية:</strong> رمز للحب بسبب شكل أوراقها.</li>
+                            <li><strong>مقاومة:</strong> تتحمل الإهمال وقلة الري.</li>
+                            <li><strong>أزهار عطرية:</strong> أزهار شمعية جميلة.</li>
+                        </ul>
+                    </div>
+
+                    <!-- محتوى المعلومات العامة -->
+                    <div class="tab-pane" id="content4">
+                        <p>
+                            <strong>الموطن الأصلي:</strong> جنوب شرق آسيا.<br>
+                            <strong>ملحوظة:</strong> الورقة المفردة قد تبقى لسنوات دون نمو جديد.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- زر الرجوع للمعرض -->
+            <a href="index.html#Hoya-kerri-plant" class="back">
+                ← العودة إلى المعرض
+            </a>
+
+        </div>
+    </section>
+
+</body>
+</html>

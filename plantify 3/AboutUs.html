@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <!-- إعدادات الترميز والعرض -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بلانتيفاي - من نحن و تواصل معنا</title>
+
+    <!-- استيراد خط عربي (Cairo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+    <!-- ملفات التنسيق -->
+    <link rel="stylesheet" href="AboutUs.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="navBar.css">
+
+    <!-- أيقونات Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="images/icon3.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ============================ -->
+    <!-- شريط التنقل العلوي (Navbar) -->
+    <!-- ============================ -->
+    <header class="navbar">
+
+        <!-- شعار الموقع -->
+        <div class="logo">
+            <img style="margin: 2px;" src="images/logo5.jpeg" alt="شعار بلانتيفاي" class="logo-img" />
+            <span class="logo-text">بلانتيفاي</span>
+        </div>
+
+        <!-- روابط التنقل -->
+        <nav class="nav-links">
+            <a href="index.html">الرئيسية</a>
+            <a href="AboutUs.html">من نحن</a>
+            <!-- قائمة النباتات المنسدلة -->
+            <div class="dropdown">
+                <button class="dropdown-btn">
+                    النباتات
+                    <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem; margin-right: 5px;"></i>
+                </button>
+
+                <div class="dropdown-menu">
+                    <a href="index.html#section-header" class="filter-link" data-filter="all">الكل</a>
+                    <a href="index.html#section-header" class="filter-link" data-filter="internal">نباتات داخلية</a>
+                    <a href="index.html#section-header" class="filter-link" data-filter="external">نباتات خارجية</a>
+                    <a href="index.html#section-header" class="filter-link" data-filter="shade">نباتات ظل</a>
+                    <a href="index.html#section-header" class="filter-link" data-filter="flowering">نباتات مزهرة</a>
+                    <a href="index.html#section-header" class="filter-link" data-filter="succulents">نباتات
+                        العصاريات</a>
+                </div>
+            </div>
+
+            <a href="AboutUs.html">من نحن</a>
+            <a href="AboutUs.html#contact-us-section">اتصل بنا</a>
+        </nav>
+
+        <!-- أيقونة الملف الشخصي -->
+        <div class="navbar-actions">
+            <a href="user.html" style="display: inline-block;">
+                <button class="cart" aria-label="الملف الشخصي">
+                    <img src="images/profile.png" alt="الملف الشخصي" class="action-icon">
+                </button>
+            </a>
+        </div>
+
+    </header>
+
+    <!-- ============================ -->
+    <!-- المحتوى الرئيسي -->
+    <!-- ============================ -->
+
+
+    <main class="main-content">
+
+        <!-- ---------------------------------- -->
+        <!-- 1. About Us Section (من نحن) -->
+        <!-- ---------------------------------- -->
+        <section class="section" id="about-us-section">
+            <div class="section-header">
+                <h2>رؤيتنا الخضراء</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>في "بلانتيفاي"، نؤمن بأن الطبيعة يجب ألا تبقى خارج المنزل. تأسس موقعنا على شغف عميق بالنباتات
+                        الداخلية ودورها في تحسين جودة الحياة والمساحات المعيشية. مهمتنا هي تبسيط فن العناية بالنباتات
+                        وتقديم مجموعة مختارة من أجود الأنواع التي تناسب كل منزل، سواء كنت خبيراً في الزراعة أو مبتدئاً
+                        يبحث عن نبتة سهلة العناية.</p>
+                    <p>نحن هنا لنكون دليلك من البذرة إلى الازدهار. لا نقدم نباتات وحسب، بل نقدم تجربة متكاملة تبدأ من
+                        الإلهام وتنتهي بالنمو الصحي والمستدام، مع توفير الإرشادات الدقيقة والمنتجات اللازمة لتخلق جنتك
+                        الخضراء الخاصة في أي زاوية من منزلك.</p>
+                </div>
+
+                <div class="mission-vision">
+                    <h4>قيمنا الأساسية</h4>
+                    <ul>
+                        <li><i class="fas fa-leaf"></i> الجودة والاستدامة</li>
+                        <li><i class="fas fa-seedling"></i> تبسيط العناية بالنباتات</li>
+                        <li><i class="fas fa-sun"></i> إلهام المساحات الخضراء</li>
+                        <li><i class="fas fa-handshake"></i> الشفافية في الإرشاد</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== قسم تواصل معنا ===== -->
+        <section class="section" id="contact-us-section">
+            <div class="section-header">
+                <h2>نحن هنا لمساعدتك</h2>
+            </div>
+
+            <div class="contact-grid">
+
+                <!-- معلومات الاتصال -->
+                <div class="contact-info-block">
+                    <h3>معلومات الاتصال</h3>
+
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>العنوان: مبنى النباتات الخضراء، شارع الطبيعة، طرابلس ليبيا</span>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@plantify.com">info@plantify.com</a>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+218912957857">+218912957857</a>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <span>ساعات العمل: من 9 صباحاً حتى 6 مساءً (الأحد - الخميس)</span>
+                    </div>
+                </div>
+
+                <!-- نموذج التواصل -->
+                <div class="contact-form">
+                    <h3>أرسل لنا رسالة</h3>
+
+                    <form action="#" method="POST">
+                        <label for="name">الاسم الكامل:</label>
+                        <input type="text" id="name" name="name" required placeholder="أدخل اسمك الكريم">
+
+                        <label for="email">البريد الإلكتروني:</label>
+                        <input type="email" id="email" name="email" required placeholder="example@domain.com">
+
+                        <label for="message">رسالتك:</label>
+                        <textarea id="message" name="message" required placeholder="كيف يمكننا مساعدتك؟"></textarea>
+
+                        <button type="submit" class="submit-btn">إرسال الرسالة</button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+    <!-- ============================ -->
+    <!-- قسم الفوتر Footer -->
+    <!-- ============================ -->
+    <footer class="footer-container">
+        <div class="footer-content">
+
+            <!-- 1. شعار الموقع فقط -->
+            <div class="footer-section footer-logo-section">
+                <!-- صورة الشعار -->
+                <img src="images/logo5.jpeg" alt="شعار بلانتيفاي" class="logo-img" />
+            </div>
+
+            <!-- 2. قسم من نحن -->
+            <div class="footer-section footer-about">
+                <h4>نبتة حياتك</h4>
+                <p>موقع بلانتيفاي هو وجهتك الأولى لجميع مستلزمات النباتات الداخلية والخارجية. نحن نؤمن بأن الطبيعة يجب
+                    أن تكون جزءاً من حياتك اليومية، ونسعى لتوفير أجود المنتجات والإرشادات لبيئة خضراء مستدامة.</p>
+                <p>مهمتنا هي إلهامك لخلق مساحتك الخضراء الخاصة.</p>
+            </div>
+
+            <!-- 3. معلومات الاتصال -->
+            <div class="footer-section footer-contact">
+                <h4>تواصل معنا</h4>
+                <ul>
+                    <li><a href="mailto:info@plantify.com">البريد الإلكتروني: info@plantify.com</a></li>
+                    <li><a href="tel:+218912957857">هاتف/واتساب: +218912957857</a></li>
+                    <li>العنوان: مبنى النباتات الخضراء، شارع الطبيعة، طرابلس ليبيا</li>
+                    <li>ساعات العمل: من 9 صباحاً حتى 6 مساءً</li>
+                </ul>
+            </div>
+
+            <!-- 4. وسائل التواصل الاجتماعي -->
+            <div class="footer-section footer-social">
+                <h4>تابعنا</h4>
+                <p>انضم إلينا في رحلتنا الخضراء على شبكات التواصل الاجتماعي للحصول على أحدث النصائح والعروض.</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com" class="social-icon" aria-label="facebook"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" class="social-icon" aria-label="instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com" class="social-icon" aria-label="twitter"><i
+                            class="fab fa-twitter"></i></a>
+                    <a href="https://pinterest.com" class="social-icon" aria-label="pinterest"><i
+                            class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- شريط حقوق الملكية -->
+        <div class="footer-copyright cairo">
+            <p>&copy; <span id="year">2025</span> بلانتيفاي. جميع الحقوق محفوظة.</p>
+            <p class="footer-team">
+                🌱 Built by three minds, one green vision <br>
+                Baraah · Fouz · Rawan
+            </p>
+        </div>
+    </footer>
+
+    <!-- ملف الجافاسكربت -->
+    <script src="darkMode.js"></script>
+
+</body>
+
+</html>

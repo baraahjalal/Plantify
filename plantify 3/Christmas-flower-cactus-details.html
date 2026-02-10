@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل نبات صبار الكريسماس</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="details.css">
+    <link rel="icon" href="images/icon3.ico" type="image/x-icon">
+
+</head>
+<body>
+
+    <!-- الكلاس الرئيسي للتفاصيل -->
+    <section class="details">
+        
+        <!-- قسم الصورة ومعرض الصور المصغرة -->
+        <div class="image-section">
+            <!-- مدخلات مخفية للتحكم في معرض الصور -->
+            <input type="radio" name="gallery" id="img1" checked>
+            <input type="radio" name="gallery" id="img2">
+            <input type="radio" name="gallery" id="img3">
+
+            <!-- الصورة الرئيسية (تتغير بالـ CSS) -->
+            <div class="main-photo">
+                <div class="photo photo1" style="background-image: url(images/christmasCactus.png);"></div>
+                <div class="photo photo2" style="background-image: url(images/ChristmasCactus3.png);"></div>
+                <div class="photo photo3" style="background-image: url(images/ChristmasCactus2.png);"></div>
+            </div>
+
+            <!-- الصور المصغرة -->
+            <div class="thumbnails">
+                <label for="img1"><img src="images/christmasCactus.png" alt="صبار الكريسماس 1"></label>
+                <label for="img2"><img src="images/ChristmasCactus3.png" alt="صبار الكريسماس 2"></label>
+                <label for="img3"><img src="images/ChristmasCactus2.png" alt="صبار الكريسماس 3"></label>
+            </div>
+        </div>
+
+        <!-- قسم معلومات النبات -->
+        <div class="info">
+            <h1>صبار الكريسماس (Christmas Cactus)</h1>
+            <p class="category">نبات عصاري / مزهر شتوي / سهل العناية</p>
+
+            <!-- تبويبات باستخدام radio -->
+            <div class="tabs">
+                <input type="radio" name="tab" id="tab1" checked>
+                <label for="tab1">الوصف</label>
+
+                <input type="radio" name="tab" id="tab2">
+                <label for="tab2">نصائح العناية</label>
+
+                <input type="radio" name="tab" id="tab3">
+                <label for="tab3">الفوائد</label>
+
+                <input type="radio" name="tab" id="tab4">
+                <label for="tab4">معلومات عامة</label>
+
+                <div class="tab-content">
+                    <div class="tab-pane" id="content1">
+                        <p>صبار الكريسماس (Schlumbergera) هو نبات عصاري شتوي مزهر، يتميز بأفرعه المسطحة والمجزأة وأزهاره الوردية أو الحمراء أو البيضاء التي تظهر عادةً حول موسم الأعياد (الكريسماس).</p>
+                    </div>
+
+                    <div class="tab-pane" id="content2">
+                        <ul>
+                            <!-- معلومات العناية بصبار الكريسماس -->
+                            <li><strong>الإضاءة:</strong> يفضل الإضاءة الساطعة غير المباشرة. الإضاءة الخافتة تقلل من الإزهار.</li>
+                            <li><strong>الري:</strong> يختلف عن الصبار الصحراوي، يحتاج إلى ري أكثر. يتم الري عندما تجف الطبقة العلوية من التربة.</li>
+                            <li><strong>التزهير:</strong> للحث على الإزهار، يحتاج إلى فترة راحة في الخريف حيث يتعرض لدرجات حرارة أبرد وإضاءة أقل لفترة قصيرة.</li>
+                            <li><strong>التربة:</strong> يفضل تربة غنية جيدة التصريف.</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-pane" id="content3">
+                        <ul>
+                            <!-- فوائد صبار الكريسماس -->
+                            <li><strong>مؤشر للأعياد:</strong> يُعتبر نباتًا تقليديًا يجلب البهجة لمنزلك خلال موسم الشتاء.</li>
+                            <li><strong>طول العمر:</strong> إذا اعتنيت به جيدًا، يمكن أن يعيش لعقود طويلة وينمو ليصبح شجيرة كبيرة.</li>
+                            <li><strong>غير سام:</strong> يعتبر آمنًا للحيوانات الأليفة والأطفال، على عكس العديد من النباتات المنزلية الأخرى.</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-pane" id="content4">
+                        <p>
+                            <strong>الموطن الأصلي:</strong> غابات البرازيل المطيرة.<br>
+                            <strong>ملحوظة:</strong> يُسمى أحيانًا صبار عيد الشكر أو صبار عيد الفصح بناءً على توقيت إزهاره.<br>
+                            <strong>كيفية النشر:</strong> يتم بسهولة عبر قطع الأفرع (السيقان) وتركها تجف قبل زراعتها.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- زر العودة -->
+            <a href="index.html#Christmas-flower-cactus" class="back">← العودة إلى المعرض</a>
+        </div>
+    </section>
+
+</body>
+</html>

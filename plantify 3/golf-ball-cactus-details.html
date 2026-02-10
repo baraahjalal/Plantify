@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- ترميز الصفحة -->
+    <meta charset="UTF-8">
+
+    <!-- إعدادات الاستجابة للأجهزة المختلفة -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- عنوان الصفحة -->
+    <title>تفاصيل نبات صبار كرة الغولف</title>
+
+    <!-- خط Cairo من Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;800&display=swap" rel="stylesheet">
+
+    <!-- ملف التنسيقات الخاص بصفحة التفاصيل -->
+    <link rel="stylesheet" href="details.css">
+    <link rel="icon" href="images/icon3.ico" type="image/x-icon">
+
+</head>
+
+<body>
+
+    <!-- ============================= -->
+    <!-- قسم تفاصيل النبات الرئيسي -->
+    <!-- ============================= -->
+    <section class="details">
+
+        <!-- ============================= -->
+        <!-- قسم معرض الصور -->
+        <!-- ============================= -->
+        <div class="image-section">
+
+            <!-- أزرار التحكم (Radio Buttons) للتنقل بين الصور -->
+            <input type="radio" name="gallery" id="img1" checked>
+            <input type="radio" name="gallery" id="img2">
+            <input type="radio" name="gallery" id="img3">
+
+            <!-- الصورة الرئيسية -->
+            <div class="main-photo">
+                <div class="photo photo1" style="background-image: url(images/cactus3.png);"></div>
+                <div class="photo photo2" style="background-image: url(images/cactus1.png);"></div>
+                <div class="photo photo3" style="background-image: url(images/shortCactus.png);"></div>
+            </div>
+
+            <!-- الصور المصغّرة -->
+            <div class="thumbnails">
+                <label for="img1">
+                    <img src="images/cactus3.png" alt="صبار كرة الغولف 1">
+                </label>
+                <label for="img2">
+                    <img src="images/cactus1.png" alt="صبار كرة الغولف 2">
+                </label>
+                <label for="img3">
+                    <img src="images/shortCactus.png" alt="صبار كرة الغولف 3">
+                </label>
+            </div>
+
+        </div>
+
+        <!-- ============================= -->
+        <!-- قسم معلومات النبات -->
+        <!-- ============================= -->
+        <div class="info">
+
+            <!-- اسم النبات -->
+            <h1>صبار كرة الغولف (Parodia - Golf Ball Cactus)</h1>
+
+            <!-- تصنيف النبات -->
+            <p class="category">صبار / كروي / مزهر / سهل الحفظ</p>
+
+            <!-- ============================= -->
+            <!-- التبويبات (Tabs) -->
+            <!-- ============================= -->
+            <div class="tabs">
+
+                <!-- تبويب الوصف -->
+                <input type="radio" name="tab" id="tab1" checked>
+                <label for="tab1">الوصف</label>
+
+                <!-- تبويب العناية -->
+                <input type="radio" name="tab" id="tab2">
+                <label for="tab2">نصائح العناية</label>
+
+                <!-- تبويب الفوائد -->
+                <input type="radio" name="tab" id="tab3">
+                <label for="tab3">الفوائد</label>
+
+                <!-- تبويب معلومات عامة -->
+                <input type="radio" name="tab" id="tab4">
+                <label for="tab4">معلومات عامة</label>
+
+                <!-- محتوى التبويبات -->
+                <div class="tab-content">
+
+                    <!-- محتوى الوصف -->
+                    <div class="tab-pane" id="content1">
+                        <p>
+                            صبار كرة الغولف، عادةً من جنس باروديا (Parodia) أو نوتبكتوس (Notocactus)،
+                            هو نبات صبار صغير الحجم وكروي الشكل، يتميز بأضلاعه الواضحة وأشواكه الناعمة
+                            والقصيرة. يزهر بأزهار جميلة وملونة من أعلى النبات.
+                        </p>
+                    </div>
+
+                    <!-- محتوى العناية -->
+                    <div class="tab-pane" id="content2">
+                        <ul>
+                            <li><strong>الإضاءة:</strong> يحتاج إلى ضوء ساطع جداً مع تعرّض مباشر للشمس.</li>
+                            <li><strong>الري:</strong> ري قليل جداً، فقط بعد جفاف التربة تماماً.</li>
+                            <li><strong>التربة:</strong> تربة ذات تصريف ممتاز للماء.</li>
+                            <li><strong>التسميد:</strong> سماد خاص بالصبار في الربيع والصيف.</li>
+                        </ul>
+                    </div>
+
+                    <!-- محتوى الفوائد -->
+                    <div class="tab-pane" id="content3">
+                        <ul>
+                            <li><strong>صغير الحجم:</strong> مناسب للأحواض الصغيرة.</li>
+                            <li><strong>جمال الإزهار:</strong> أزهار زاهية تلفت الانتباه.</li>
+                            <li><strong>التحمّل:</strong> مقاوم للجفاف والحرارة.</li>
+                        </ul>
+                    </div>
+
+                    <!-- محتوى المعلومات العامة -->
+                    <div class="tab-pane" id="content4">
+                        <p>
+                            <strong>الموطن الأصلي:</strong> أمريكا الجنوبية.<br>
+                            <strong>سرعة النمو:</strong> بطيئة جداً.<br>
+                            <strong>معلومة:</strong> بعض الأنواع تبدو وكأنها مغطاة بزغب ناعم للحماية من الشمس.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- زر العودة للصفحة الرئيسية -->
+            <a href="index.html#golf-ball-cactus" class="back">
+                ← العودة إلى المعرض
+            </a>
+
+        </div>
+    </section>
+
+</body>
+</html>
